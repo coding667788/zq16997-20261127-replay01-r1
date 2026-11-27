@@ -1,0 +1,40 @@
+{
+  "device_key": "device-secret-key-0001",
+  "approver_keys": {
+    "alice": "key-alice-0001",
+    "bob": "key-bob-0002",
+    "carol": "key-carol-0003"
+  },
+  "domains": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+  ],
+  "mirrors": {
+    "1": [
+      "D1",
+      "D3"
+    ],
+    "2": [
+      "D2",
+      "D5"
+    ]
+  },
+  "spare_domain": "D4",
+  "queries": [
+    {
+      "object_id": "doc1",
+      "principal": "auditor",
+      "permission": "read"
+    },
+    {
+      "object_id": "doc1",
+      "principal": "auditor",
+      "permission": "read",
+      "token": "TK7"
+    }
+  ],
+  "faults": []
+}

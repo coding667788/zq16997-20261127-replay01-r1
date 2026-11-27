@@ -1,0 +1,18 @@
+{
+  "device_key": "device-secret-key-0001",
+  "approver_keys": {"alice":"key-alice-0001","bob":"key-bob-0002","carol":"key-carol-0003"},
+  "domains": ["D1","D2","D3","D4","D5"],
+  "mirrors": {"1":["D1","D3"],"2":["D2","D5"]},
+  "spare_domain": "D4",
+  "baseline": [
+    {"id":"boot_doc1","ftype":"BOOT","payload":{"object_id":"doc1","acl":{"owner":["read","write"],"auditor":["read"]},"lock":"owner","roles":{"sec":["alice","bob","carol"]},"quorum":2,"revoked":[]}},
+    {"id":"token_tk7","ftype":"TOKEN_ISSUE","payload":{"token":"TK7","principal":"auditor"}}
+  ],
+  "transactions": [
+    {"receipt_id":"R-REVOKE-1","object_id":"doc1","operation":"REVOKE_TOKEN","params":{"token":"TK7"},"required_roles":["sec"],"approvers":["alice","bob"]}
+  ],
+  "queries": [
+    {"object_id":"doc1","principal":"auditor","permission":"read"},
+    {"object_id":"doc1","principal":"auditor","permission":"read","token":"TK7"}
+  ]
+}

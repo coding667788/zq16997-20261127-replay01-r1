@@ -1,0 +1,8 @@
+{
+  "id": "CRASH-LOSTBC",
+  "dead_domain": "D5",
+  "partial_action": null,
+  "partial_mode": null,
+  "duplicate_commit": true,
+  "lose_broadcast": true
+}
